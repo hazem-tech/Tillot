@@ -4,12 +4,12 @@
     <title>Tillot</title>
     <item>
       <title>Tillot 1.2.1</title>
-      <pubDate>Wed, 02 Dec 2026 07:23:58 GMT</pubDate>
-      <sparkle:version>9</sparkle:version>
+      <pubDate>Sun, 06 Dec 2026 04:34:50 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Restored website keyword matching, including saved entries and the built-in Tillot website exception.</p>]]></description>
-      <enclosure url="https://github.com/hazem-tech/tillot/releases/download/v1.2.1-9/Tillot.dmg" type="application/octet-stream" sparkle:edSignature="J437YjALnDyWFmW6qbuFo5KVxPXeOy1dQptETeOJsV8S4NDX4oc/LhOIuQuHX8660KQ5UomAFkLbS8zGYRoNBQ==" length="17488990" />
+      <description><![CDATA[<p>Planner updates and task editing improvements</p>]]></description>
+      <enclosure url="https://github.com/hazem-tech/tillot/releases/download/v1.2.1-10/Tillot.dmg" type="application/octet-stream" sparkle:edSignature="vPn+J+CK/gEnokEyUMjdtKmuTDacr+Zcsh3J87bJJAO77zg/nAxvMF+C/NPxJuerahIb91wzBF/PjizCgfcqCg==" length="17570101" />
     </item>
   </channel>
 </rss>
