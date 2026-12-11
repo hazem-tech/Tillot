@@ -3,13 +3,13 @@
   <channel>
     <title>Tillot</title>
     <item>
-      <title>Tillot 1.2.1</title>
-      <pubDate>Sun, 06 Dec 2026 04:34:50 GMT</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>Tillot 1.2.2</title>
+      <pubDate>Fri, 11 Dec 2026 10:18:48 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Planner updates and task editing improvements</p>]]></description>
-      <enclosure url="https://github.com/hazem-tech/tillot/releases/download/v1.2.1-10/Tillot.dmg" type="application/octet-stream" sparkle:edSignature="vPn+J+CK/gEnokEyUMjdtKmuTDacr+Zcsh3J87bJJAO77zg/nAxvMF+C/NPxJuerahIb91wzBF/PjizCgfcqCg==" length="17570101" />
+      <description><![CDATA[<p>Planner and task editing improvements.</p>]]></description>
+      <enclosure url="https://github.com/hazem-tech/tillot/releases/download/v1.2.2-11/Tillot.dmg" type="application/octet-stream" sparkle:edSignature="+z1gSfb4A9VbnVGskXyHJGYJigsQs+TyXR4H6dNfqtDOed+ELuIg46i9Hioo9e0aWuzF3fARTX1TB24iw4gmCw==" length="17491851" />
     </item>
   </channel>
 </rss>
