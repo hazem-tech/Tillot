@@ -4,12 +4,12 @@
     <title>Tillot</title>
     <item>
       <title>Tillot 1.2.2</title>
-      <pubDate>Fri, 11 Dec 2026 10:18:48 GMT</pubDate>
-      <sparkle:version>11</sparkle:version>
+      <pubDate>Wed, 23 Dec 2026 02:49:23 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
       <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Planner and task editing improvements.</p>]]></description>
-      <enclosure url="https://github.com/hazem-tech/tillot/releases/download/v1.2.2-11/Tillot.dmg" type="application/octet-stream" sparkle:edSignature="+z1gSfb4A9VbnVGskXyHJGYJigsQs+TyXR4H6dNfqtDOed+ELuIg46i9Hioo9e0aWuzF3fARTX1TB24iw4gmCw==" length="17491851" />
+      <description><![CDATA[<p>Added macOS integrity checks, Quit &amp; Sign Out in Account, and Open at Login &amp; Quit in Settings.</p>]]></description>
+      <enclosure url="https://github.com/hazem-tech/tillot/releases/download/v1.2.2-13/Tillot.dmg" type="application/octet-stream" sparkle:edSignature="4b9+NokYON6joD2gfuZI8jtG+EjNR1GBmG/zHmSTuGtV9aSIp7+mmcct1wA3H3V8tKikg8q6+hjym4xpnGHaCA==" length="17991487" />
     </item>
   </channel>
 </rss>
